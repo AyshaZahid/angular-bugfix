@@ -1,0 +1,74 @@
+<div class="footer-background">
+  <div class="container">
+    <div [ngClass]="{'maps-and-links': isDefaultLayout, 'maps-and-links-small': isMediumLayout || isMobileLayout}">
+      <div [ngClass]="{'maps-info': isDefaultLayout || isMediumLayout, 'maps-info-small':  isMobileLayout}">
+        <a href="https://maps.app.goo.gl/2vRwWyx3qaZ6g4g97" target="_blank">
+          <img style="width: 100%; max-width: 278px; height: auto; border-radius: 4px" src="assets/images/map.png" />
+        </a>
+        <div style="max-width: 302px; flex-direction: column; justify-content: flex-start; align-items: flex-start; gap: 16px; display: inline-flex">
+          <div style="color: #1C1C1C; font-size: 16px; font-family: Poppins; font-weight: 400; text-transform: uppercase; line-height: 24px; word-wrap: break-word">visit us</div>
+          <div style="align-self: stretch; color: #1C1C1C; font-size: 26px; font-family: Poppins; font-weight: 600; line-height: 36px; word-wrap: break-word">9722 27 Ave NW, Edmonton AB T6N 1B2</div>
+          <div style="align-self: stretch; color: #6C6C6C; font-size: 16px; font-family: Poppins; font-weight: 400; line-height: 32px; word-wrap: break-word">Tuesday, 11 a.m. - 8 p.m.<br/>Wednesday, 11 a.m. - 8 p.m.<br/>Thursday, 11 a.m. - 8 p.m.<br/>Friday, 11 a.m. - 8 p.m.<br/>Saturday, 11 a.m. - 8 p.m.<br/>Sunday, 12 p.m. - 6 p.m.<br/>Monday, Closed.</div>
+        </div>
+      </div>
+  
+      <div [ngClass]="{'links-block': isDefaultLayout || isMediumLayout, 'links-block-small':  isMobileLayout}">
+        <div class="company-info">
+          <div class="bold-header-text">Company</div>
+          <a class="grey-bullet-text" routerLink="/home">Home</a>
+          <a class="grey-bullet-text" routerLink="/about-us">About Us</a>
+          <a class="grey-bullet-text" routerLink="/catalogue">Shop Tires</a>
+          <a class="grey-bullet-text" href="https://maps.app.goo.gl/2vRwWyx3qaZ6g4g97" target="_blank">Location</a>
+        </div>
+    
+        <div class="follow-and-call">
+          <div class="follow-us-info">
+            <div class="bold-header-text">Follow Us</div>
+  
+            <a class="icon-button" href="https://www.instagram.com/nextlvlyeg/" target="_blank">
+              <div style="justify-content: flex-start; align-items: flex-start; gap: 12px; display: inline-flex">
+                <div style="width: 24px; height: 24px; position: relative">
+                  <img style="width: 20px; height: 20px; left: 2px; top: 2px; position: absolute;" src="assets/images/insta.svg">
+                </div>
+                <div style="text-align: center; color: #6C6C6C; font-size: 16px; font-family: Poppins; font-weight: 500; line-height: 24px; word-wrap: break-word">Instagram</div>
+              </div>
+            </a>
+  
+            <a class="icon-button" href="https://www.facebook.com/NEXTLVLYEG" target="_blank">
+              <div style="justify-content: flex-start; align-items: flex-start; gap: 12px; display: inline-flex">
+                <div style="width: 24px; height: 24px; position: relative">
+                  <img style="width: 20px; height: 20px; left: 2px; top: 2px; position: absolute;" src="assets/images/facebook.svg">
+                </div>
+                <div style="text-align: center; color: #6C6C6C; font-size: 16px; font-family: Poppins; font-weight: 500; line-height: 24px; word-wrap: break-word">Facebook</div>
+              </div>
+            </a>
+      
+          </div>
+    
+          <div class="call-info">
+            <div class="bold-header-text">Call Us</div>
+            <div style="justify-content: flex-start; align-items: flex-start; gap: 12px; display: inline-flex">
+              <div style="width: 24px; height: 24px; position: relative">
+                <div style="width: 24px; height: 24px; left: 0px; top: 0px; position: absolute"></div>
+                <img style="width: 20px; height: 20px; left: 2px; top: 2px; position: absolute;" src="assets/images/phone.svg">
+              </div>
+              <a href="tel:+15877353600" style="cursor: pointer; text-align: center; color: #6C6C6C; font-size: 16px; font-family: Poppins; font-weight: 500; text-decoration: underline; line-height: 24px; word-wrap: break-word">+15877353600</a>
+            </div>
+          </div>
+        </div>
+    
+      </div>
+    </div>
+  
+    <div class="copyright">
+      <div style="width: 100%; height: 1px; background: #6C6C6C"></div>
+      <div [ngClass]="{'copyright-info': isDefaultLayout || isMediumLayout, 'copyright-info-small': isMobileLayout}">
+        <div style="color: #6C6C6C; font-size: 16px; font-family: Poppins; font-weight: 400; line-height: 24px; word-wrap: break-word">© {{ this.year }} NEXTLVL PERFORMANCE INC. All Right Reserved.</div>
+        <div [ngClass]="{'default-copyright': isDefaultLayout || isMediumLayout, 'spaced-copyright': isMobileLayout}">
+          <a class="grey-bullet-text" routerLink="/privacy">Privacy Policy</a>
+          <a class="grey-bullet-text" routerLink="/terms">Terms of Service</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>

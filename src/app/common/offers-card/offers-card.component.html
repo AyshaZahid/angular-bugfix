@@ -1,0 +1,8 @@
+<div class="container">
+    <div class="title" [ngStyle]="{'font-size': !isDefaultLayout ? '25px' : '22px'}">{{ cardInfo.name }}</div>
+    <div class="description" [ngStyle]="{'font-size': !isDefaultLayout ? '16px' : '15px'}">{{ cardInfo.name }}>{{ cardInfo.description }}</div>
+    <button class="long-orange" (click)="openWidget()">Shop Now</button>
+    <div class="fine-print">{{ toDateString(cardInfo.valid_range.start_date, cardInfo.valid_range.end_date) }}</div>
+    <div class="fine-print">Minimum of {{ cardInfo.minimum_qualifiers.quantity }} tire purchase required</div>
+    <a class="link" href="{{cardInfo.coupon_link}}" target="_blank">{{ cardInfo.coupon_line }}</a>
+</div>

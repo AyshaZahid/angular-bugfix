@@ -1,0 +1,12 @@
+<app-header (emitSidenav)="setSidenav()"></app-header>
+<div style="margin-top: 80px">
+    <mat-sidenav-container>
+    <mat-sidenav #drawer [fixedInViewport]="true"  mode="over" position="end" style="width: 272px; margin-top: 80px;">
+        <app-sidenav (emitSizenavEventEmitter)="setSidenav()"></app-sidenav>
+    </mat-sidenav>
+    <mat-sidenav-content>
+        <router-outlet></router-outlet>
+        <app-footer></app-footer>
+    </mat-sidenav-content>
+</mat-sidenav-container>
+</div>

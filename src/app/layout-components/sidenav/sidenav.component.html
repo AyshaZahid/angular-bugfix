@@ -1,0 +1,25 @@
+<div style="max-width: 272px; height: 100%;">
+    <div style="display: flex; flex-direction: column; justify-content: space-between; align-items: center; height: 95%;">
+        <div style="display: flex; flex-direction: column; align-items: center; gap: 40px; margin-top: 48px;">
+            <a class="black-text" routerLink="/home" routerLinkActive="orange-text" (click)="emitSidenavEvent()">Home</a>
+            <a class="black-text" routerLink="/about-us" routerLinkActive="orange-text" (click)="emitSidenavEvent()">About Us</a>
+            <a class="black-text" [class.orange-text]="isRouteActive('tires')"  (click)="navigateToTireWidget()" style="cursor: pointer;">Shop Tires</a>
+            <a class="black-text" [class.orange-text]="isRouteActive('wheels')" (click)="navigateToWheels()" style="cursor: pointer;">Shop Wheels</a>
+            <a class="black-text" href="https://maps.app.goo.gl/2vRwWyx3qaZ6g4g97" target="_blank" (click)="emitSidenavEvent()">Find Us</a>
+        </div>
+
+        <div style="border-top: 1px solid #DCDCDC; width: 100%;">
+            <div style="margin-top: 32px; display: flex; justify-content: space-evenly; width: 100%;">
+                <a class="icon-button" href="https://www.instagram.com/nextlvlyeg/" target="_blank" (click)="emitSidenavEvent()">
+                    <img src="assets/images/insta.svg">
+                </a>
+                <a class="icon-button" href="https://www.facebook.com/NEXTLVLYEG" target="_blank" (click)="emitSidenavEvent()">
+                    <img src="assets/images/facebook.svg">
+                </a>
+                <a class="icon-button" href="https://maps.app.goo.gl/2vRwWyx3qaZ6g4g97" target="_blank" (click)="emitSidenavEvent()">
+                    <img src="assets/images/map.svg">
+                </a>
+            </div>
+        </div>
+    </div>
+</div>

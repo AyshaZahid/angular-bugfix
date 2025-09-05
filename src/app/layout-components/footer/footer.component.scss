@@ -1,0 +1,193 @@
+@use '../../common/variables.scss' as *;
+
+.container {
+    margin: auto;
+    box-sizing: border-box;
+    max-width: $web-width;
+    padding-top: $side-padding;
+    padding-left: $side-padding;
+    padding-right: $side-padding;
+    padding-bottom: 24px;
+    display: flex;
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 40px;
+}
+
+.footer-background {
+    width: 100%; 
+    height: 100%; 
+    background: #f0f0f0;
+    z-index: 0;
+    position: relative;
+}
+
+.maps-and-links {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 40px;
+    flex-direction: row;
+}
+
+.maps-and-links-small {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 40px;
+    flex-direction: column;
+}
+
+.maps-info {
+    box-sizing: border-box;
+    padding: 24px; 
+    background: white; 
+    border-radius: 4px; 
+    overflow: hidden; 
+    justify-content: flex-end; 
+    align-items: center;
+    gap: 24px; 
+    display: inline-flex;
+    flex-direction: row;
+}
+
+.maps-info-small {
+    box-sizing: border-box;
+    padding: 24px; 
+    background: white; 
+    border-radius: 4px; 
+    overflow: hidden; 
+    justify-content: flex-end; 
+    align-items: center;
+    gap: 24px; 
+    display: inline-flex;
+    flex-direction: column;
+}
+
+.links-block {
+    display: flex;
+    align-items: flex-start;
+    justify-content: flex-end;
+    gap: 40px;
+    flex-direction: row;
+}
+
+.links-block-small {
+    display: flex;
+    align-items: flex-start;
+    justify-content: flex-end;
+    gap: 40px;
+    flex-direction: column;
+}
+
+.follow-and-call {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 40px
+}
+
+.company-info {
+    flex-direction: column; 
+    justify-content: flex-start; 
+    align-items: flex-start; 
+    gap: 16px; 
+    display: inline-flex;
+    margin-right: 5vw;
+}
+
+.call-info {
+    flex-direction: column; 
+    justify-content: flex-start; 
+    align-items: flex-start; 
+    gap: 24px; 
+    display: inline-flex
+}
+
+.follow-us-info {
+    flex-direction: column; 
+    justify-content: flex-start; 
+    align-items: flex-start; 
+    gap: 24px; display: inline-flex;
+}
+
+.copyright {
+    width:100%;
+    padding-bottom: 24px;
+    gap: 24px;
+    display: inline-flex;
+    flex-direction: column;
+    align-content: center;
+    flex-wrap: wrap;
+}
+
+.copyright-info {
+    flex: 1 1 0; 
+    justify-content: space-between; 
+    align-items: flex-start; 
+    display: inline-flex;
+    gap: 40px
+}
+
+.copyright-info-small {
+    flex: 1 1 0; 
+    justify-content: space-between; 
+    align-items: flex-start; 
+    display: inline-flex;
+    gap: 40px;
+    flex-direction: column-reverse;
+}
+
+.bold-header-text {
+    color: #1C1C1C; 
+    font-size: 26px; 
+    font-family: Poppins; 
+    font-weight: 600; 
+    line-height: 36px; 
+    word-wrap: break-word
+}
+
+.grey-bullet-text {
+    text-align: center; 
+    color: #6C6C6C; 
+    font-size: 16px; 
+    font-family: Poppins; 
+    font-weight: 400; 
+    line-height: 24px; 
+    word-wrap: break-word;
+    text-decoration: none;
+}
+
+.grey-bullet-text:hover {
+    background-color: #1c1c1c11;
+    border-radius: 4px; 
+    cursor: pointer;
+    transition-duration: 0.2s;
+}
+
+.icon-button {
+    display: flex;
+    text-decoration: none;
+    align-items: center;
+}
+
+.icon-button:hover {
+    background-color: #1c1c1c11;
+    border-radius: 4px; 
+    cursor: pointer;
+    transition-duration: 0.2s;
+}
+
+.default-copyright {
+    justify-content: flex-start; 
+    align-items: flex-start;
+    gap: 24px; 
+    display: flex
+}
+ .spaced-copyright {
+    justify-content: flex-start; 
+    align-items: flex-start;
+    display: flex;
+    justify-content: space-between;
+    width: 100%;
+ }

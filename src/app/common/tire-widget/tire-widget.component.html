@@ -1,0 +1,270 @@
+<div [ngStyle]="{'padding': isMobileLayout ? '20px' : '40px'}" style="overflow: auto; max-width: 920px; height: 535px; background: white; box-shadow: 0px 4px 24px rgba(108, 108, 108, 0.12); border-radius: 4px;">
+  <div style="display: flex; flex-direction: row; gap: 40px" [ngStyle]="{'gap': isDefaultLayout ? '40px' : '0px'}">
+
+    <div style="display: flex; flex-direction: column;" [ngStyle]="{'max-width': isMobileLayout ? '307px' : ''}">
+      <div style="display: flex; flex-direction: row; gap: 10px; outline: #F0F0F0 solid 1px; border-radius: 4px; padding: 4px;">
+        <button [ngClass]="{'orange': byVehicle, 'white': byTireSize}" style="height: 32px;" (click)="setByVehicle()">By Vehicle</button>
+        <button [ngClass]="{'orange': byTireSize, 'white': byVehicle}" style="height: 32px;" (click)="setByTireSize()">By Tire Size</button>
+      </div>
+
+      <div *ngIf="byVehicle">
+        <div style="display: flex; flex-direction: row; gap: 40px; margin-top: 45px;">
+          <mat-form-field>
+              <mat-label>Year</mat-label>
+              <mat-select [formControl]="yearsFormControl" required>
+                <mat-option *ngFor="let year of years" [value]="year">
+                  {{ year }}
+                </mat-option>
+              </mat-select>
+              <mat-error *ngIf="!isMobileLayout">Please choose a year</mat-error>
+            </mat-form-field>
+      
+            <mat-form-field>
+              <mat-label>Make</mat-label>
+              <mat-select [formControl]="makesFormControl" required>
+                <mat-option *ngFor="let make of makes" [value]="make">
+                  {{ make }}
+                </mat-option>
+              </mat-select>
+              <mat-error *ngIf="!isMobileLayout">Please choose a make</mat-error>
+            </mat-form-field>
+        </div>
+    
+        <mat-form-field>
+            <mat-label>Model</mat-label>
+            <mat-select [formControl]="modelsFormControl" required>
+              <mat-option *ngFor="let model of models" [value]="model">
+                {{ model }}
+              </mat-option>
+            </mat-select>
+            <mat-error *ngIf="!isMobileLayout">Please choose a model</mat-error>
+        </mat-form-field>
+    
+        <mat-form-field>
+            <mat-label>Trim</mat-label>
+            <mat-select [formControl]="trimsFormControl" required>
+              <mat-option *ngFor="let trim of trims" [value]="trim">
+                {{ trim }}
+              </mat-option>
+            </mat-select>
+            <mat-error *ngIf="!isMobileLayout">Please choose a trim</mat-error>
+        </mat-form-field>
+    
+        <mat-form-field>
+            <mat-label>Tire Size</mat-label>
+            <mat-select [formControl]="tireSizesFormControl" required>
+              <mat-option *ngFor="let tire of tires" [value]="tire.id">
+                <div style="display: flex; align-items: flex-start; flex-direction: row;">
+                  <div style="font-weight: 600;">{{ tire.name }}</div> &nbsp; | {{ tire.description }}
+                </div>
+              </mat-option>
+            </mat-select>
+            <mat-error *ngIf="!isMobileLayout">Please choose a tire size</mat-error>
+        </mat-form-field>
+    
+        <mat-form-field>
+            <mat-label>Season</mat-label>
+            <mat-select [formControl]="seasonsFormControl" required>
+                <mat-option [value]="'all'">
+                  All Tires
+                </mat-option>
+                <mat-option *ngFor="let season of seasons" [value]="season.value">
+                  {{ season.description }}
+                </mat-option>
+            </mat-select>
+            <mat-error *ngIf="!isMobileLayout">Please choose a season</mat-error>
+        </mat-form-field>
+    
+        <button [ngClass]="{'orange': !findByVehicleDisabled(), '': findByVehicleDisabled()}" style="height: 40px;" 
+        [disabled]="findByVehicleDisabled()"
+        (click)="submitSearchByVehicle()">
+          Find Your Tires Now
+        </button>
+      </div>
+
+      <div *ngIf="byTireSize">
+        <div *ngIf="!differentRearSize" (click)="setDifferentRearSizeOn()" 
+        style="width: fit-content; margin-top: 10px; margin-bottom: 10px; color: #FF3600; font-weight: 600; text-decoration: underline; cursor: pointer;">
+          Add Different Rear Size
+        </div>
+
+        <div *ngIf="differentRearSize" (click)="setDifferentRearSizeOff()" 
+        style="width: fit-content; margin-top: 10px; margin-bottom: 10px; color: #FF3600; font-weight: 600; text-decoration: underline; cursor: pointer;">
+          Hide Rear Size
+        </div>
+        
+        <div *ngIf="!differentRearSize">
+          <div style="display: flex; flex-direction: row; gap: 40px">
+            <mat-form-field>
+                <mat-label>Width</mat-label>
+                <mat-select [formControl]="frontWidthFormControl" required>
+                  <mat-option *ngFor="let width of frontWidth" [value]="width.value">
+                    {{ width.description }}
+                  </mat-option>
+                </mat-select>
+                <mat-error *ngIf="!isMobileLayout">Please choose a width</mat-error>
+              </mat-form-field>
+        
+              <mat-form-field>
+                <mat-label>Profile</mat-label>
+                <mat-select [formControl]="frontProfileFromControl" required>
+                  <mat-option *ngFor="let h of frontFilteredProfiles" [value]="h">
+                    {{ h =='0' ? 'None' : h }}
+                  </mat-option>
+                </mat-select>
+                <mat-error *ngIf="!isMobileLayout">Please choose a profile</mat-error>
+              </mat-form-field>
+          </div>
+      
+          <mat-form-field>
+              <mat-label>Wheel Size</mat-label>
+              <mat-select [formControl]="frontWheelSizeFormControl" [required]="frontFilteredWheelSizes.length > 0">
+                <mat-option *ngFor="let w of frontFilteredWheelSizes" [value]="w">
+                  {{ w }}"
+                </mat-option>
+              </mat-select>
+              <mat-error *ngIf="!isMobileLayout">Please choose a size</mat-error>
+          </mat-form-field>
+      
+          <mat-form-field>
+              <mat-label>Season</mat-label>
+              <mat-select [formControl]="seasonsFormControl" required>
+                <mat-option [value]="'all'">
+                  All Tires
+                </mat-option>
+                <mat-option *ngFor="let season of seasons" [value]="season.value">
+                  {{ season.description }}
+                </mat-option>
+            </mat-select>
+              <mat-error *ngIf="!isMobileLayout">Please choose a season</mat-error>
+          </mat-form-field>
+      
+          <mat-form-field>
+              <mat-label>Speed Rating</mat-label>
+              <mat-select [formControl]="speedRatingFormControl">
+                <mat-option>
+                  None
+                </mat-option>
+                <mat-option *ngFor="let rating of speedRating" [value]="rating.value">
+                  {{ rating.description }}
+                </mat-option>
+              </mat-select>
+          </mat-form-field>
+      
+          <mat-form-field>
+              <mat-label>Load Index</mat-label>
+              <mat-select [formControl]="loadIndexFormControl">
+                <mat-option>
+                  None
+                </mat-option>
+                <mat-option *ngFor="let index of loadIndex" [value]="index.value">
+                  {{ index.description }}
+                </mat-option>
+              </mat-select>
+          </mat-form-field>
+      
+          <button [ngClass]="{'orange': !findByTireSizeSameTiresDisabed(), '': findByTireSizeSameTiresDisabed()}" style="height: 40px;" 
+          [disabled]="findByTireSizeSameTiresDisabed()"
+          (click)="submitSearchByTireSame()">
+            Find Your Tires Now
+          </button>
+        </div>
+
+        <div *ngIf="differentRearSize" style="max-width: 480px; height: 450px; display: flex; flex-direction: column;">
+          <div style="display: flex; flex-direction: row; gap: 40px">
+            <mat-form-field>
+                <mat-label>Front Tire Width</mat-label>
+                <mat-select [formControl]="frontWidthFormControl" required>
+                  <mat-option *ngFor="let width of frontWidth" [value]="width.value">
+                    {{ width.description }}
+                  </mat-option>
+                </mat-select>
+                <mat-error *ngIf="!isMobileLayout">Please choose a width</mat-error>
+              </mat-form-field>
+        
+              <mat-form-field>
+                <mat-label>Rear Tire Width</mat-label>
+                <mat-select [formControl]="rearWidthFormControl" required>
+                  <mat-option *ngFor="let width of rearWidth" [value]="width.value">
+                    {{ width.description }}
+                  </mat-option>
+                </mat-select>
+                <mat-error *ngIf="!isMobileLayout">Please choose a width</mat-error>
+              </mat-form-field>
+          </div>
+
+          <div style="display: flex; flex-direction: row; gap: 40px">
+            <mat-form-field>
+                <mat-label>Front Tire Profile</mat-label>
+                <mat-select [formControl]="frontProfileFromControl" required>
+                  <mat-option *ngFor="let h of frontFilteredProfiles" [value]="h">
+                    {{ h =='0' ? 'None' : h }}
+                  </mat-option>
+                </mat-select>
+                <mat-error *ngIf="!isMobileLayout">Please choose a profile</mat-error>
+              </mat-form-field>
+        
+              <mat-form-field>
+                <mat-label>Rear Tire Profile</mat-label>
+                <mat-select [formControl]="rearProfileFromControl" required>
+                  <mat-option *ngFor="let h of rearFilteredProfiles" [value]="h">
+                    {{ h =='0' ? 'None' : h }}
+                  </mat-option>
+                </mat-select>
+                <mat-error *ngIf="!isMobileLayout">Please choose a profile</mat-error>
+              </mat-form-field>
+          </div>
+
+          <div style="display: flex; flex-direction: row; gap: 40px">
+            <mat-form-field>
+                <mat-label>Front Wheel Size</mat-label>
+                <mat-select [formControl]="frontWheelSizeFormControl" [required]="frontFilteredWheelSizes.length > 0">
+                  <mat-option *ngFor="let w of frontFilteredWheelSizes" [value]="w">
+                    {{ w }}"
+                  </mat-option>
+                </mat-select>
+                <mat-error *ngIf="!isMobileLayout">Please choose a size</mat-error>
+              </mat-form-field>
+        
+              <mat-form-field>
+                <mat-label>Rear Wheel Size</mat-label>
+                <mat-select [formControl]="rearWheelSizeFormControl" [required]="rearFilteredWheelSizes.length > 0">
+                  <mat-option *ngFor="let w of rearFilteredWheelSizes" [value]="w">
+                    {{ w }}"
+                  </mat-option>
+                </mat-select>
+                <mat-error *ngIf="!isMobileLayout">Please choose a size</mat-error>
+              </mat-form-field>
+          </div>
+
+          <mat-form-field>
+            <mat-label>Tire Season</mat-label>
+            <mat-select [formControl]="seasonsFormControl" required>
+              <mat-option [value]="'all'">
+                All Tires
+              </mat-option>
+              <mat-option *ngFor="let season of seasons" [value]="season.value">
+                {{ season.description }}
+              </mat-option>
+          </mat-select>
+            <mat-error *ngIf="!isMobileLayout">Please choose a season</mat-error>
+          </mat-form-field>
+      
+          <button [ngClass]="{'orange': !findByTireSizeDiffTiresDisabed(), '': findByTireSizeDiffTiresDisabed()}" style="height: 40px; margin-top: auto;" 
+          [disabled]="findByTireSizeDiffTiresDisabed()"
+          (click)="submitSearchByTireDiff()">
+            Find Your Tires Now
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <div *ngIf="byVehicle && isDefaultLayout" style="display: flex; flex-direction: column; justify-content: center;">
+      <img style="max-width: 400px; height: 216px; object-fit: cover;" src="assets/images/blurry-orange-car.png">
+    </div>
+
+    <div *ngIf="byTireSize && isDefaultLayout" style="display: flex; flex-direction: column; justify-content: center;">
+      <img style="max-width: 400px; height: 375px; object-fit: cover;" src="assets/images/tire-size.png">
+    </div>
+  </div>
+</div>

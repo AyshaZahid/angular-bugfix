@@ -1,0 +1,26 @@
+<div class="header">
+  <div class="container">
+    <a routerLink="/home" [ngClass]="{'centered-img': isMobileLayout || isMediumLayout}" >
+      <img [style.width]="isMobileLayout ? '80%' : '100%'" src="assets/images/Logo.svg" class="logo">
+    </a>
+    <div class="pages-container" *ngIf="isDefaultLayout">
+      <a class="black-text" routerLink="/home" routerLinkActive="orange-text">Home</a>
+      <a class="black-text" routerLink="/about-us" routerLinkActive="orange-text">About Us</a>
+      <a class="black-text" (click)="navigateToTireWidget()" [class.orange-text]="isRouteActive('tires')" style="cursor: pointer;">Shop Tires</a>
+      <a class="black-text" (click)="navigateToWheels()" [class.orange-text]="isRouteActive('wheels')" style="cursor: pointer;">Shop Wheels</a>
+      <a class="black-text" href="https://maps.app.goo.gl/2vRwWyx3qaZ6g4g97" target="_blank">Find Us</a>
+    </div> 
+    <div class="info-container">
+      <a *ngIf="isDefaultLayout" class="icon-button" href="https://www.instagram.com/nextlvlyeg/" target="_blank">
+        <img src="assets/images/insta.svg">
+      </a>
+      <a *ngIf="isDefaultLayout" class="icon-button" href="https://maps.app.goo.gl/2vRwWyx3qaZ6g4g97" target="_blank">
+        <img src="assets/images/map.svg">
+      </a>
+      <button class="button-desktop" [ngClass]="{'button-desktop': isDefaultLayout || isMediumLayout, 'button-mobile': isMobileLayout}" (click)="openBookingWindow()">Book</button>
+      <a style="display: flex;" *ngIf="!isDefaultLayout" (click)="emitToggle()">
+        <img src="assets/images/hamburger.svg">
+      </a>
+    </div> 
+  </div>
+</div>

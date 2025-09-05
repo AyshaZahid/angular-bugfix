@@ -1,0 +1,114 @@
+<div style="width: 100%; flex-direction: column; align-items: flex-start; gap: 40px; display: inline-flex;" [ngStyle]="{'align-items': isMobileLayout ? 'center' : 'flex-start'}">
+    <div style="flex-direction: column; justify-content: flex-start; align-items: flex-start; gap: 16px; display: inline-flex">
+      <div style="max-width: 620px;">
+        <div style="align-self: stretch; color: #FF3600; font-size: 16px; font-family: Poppins; font-weight: 600; text-transform: uppercase; line-height: 24px; word-wrap: break-word">All you can need</div>
+        <div style="align-self: stretch; color: #1C1C1C; font-size: 40px; font-family: Poppins; font-weight: 600; line-height: 56px; word-wrap: break-word">Services</div>
+        <div style="align-self: stretch; color: #6C6C6C; font-size: 16px; font-family: Poppins; font-weight: 400; line-height: 24px; word-wrap: break-word">Enhance journeys with advanced remote starters, cutting-edge security systems, backup cameras, and cutting-edge radios for comfort, convenience, safety, and entertainment.</div>
+      </div>
+    </div>
+
+    <div class="gallery" 
+    [ngStyle]="{'grid-template-rows': !isMediumLayout ? 'repeat(4, 360px)' : 'repeat(4, 450px)'}"
+     *ngIf="!isMobileLayout">
+      <div class="gallery__item gallery__item--1">
+          <div class="text-box">
+            <div style="max-width: 371px; opacity: 0.25; color: #1C1C1C; font-size: 26px; font-family: Poppins; font-weight: 600; line-height: 36px; word-wrap: break-word">1</div>
+            <div style="flex-direction: column; justify-content: flex-start; align-items: flex-start; gap: 24px; display: flex">
+              <div style="max-width: 371px; color: #1C1C1C; font-size: 26px; font-family: Poppins; font-weight: 600; line-height: 36px; word-wrap: break-word">Tires & Wheels</div>
+              <div style="max-width: 540px; color: #6C6C6C; font-size: 16px; font-family: Poppins; font-weight: 400; line-height: 24px; word-wrap: break-word">Elevate your ride to the next level with our premium selection of tires and wheels at competitive prices. Our cutting-edge tire machines guarantee precision installation, enhancing safety and style in every mile you drive. Elevate your driving experience with the perfect blend of performance and aesthetics.</div>
+            </div>
+          </div>
+      </div>
+      <div class="gallery__item gallery__item--2">
+          <img src="assets/images/tire-rolling.png" alt="Gallery image 2" class="gallery__img">
+      </div>
+      <div class="gallery__item gallery__item--3">
+          <img src="assets/images/remote-start.png" alt="Gallery image 3" class="gallery__img">
+      </div>
+      <div class="gallery__item gallery__item--4">
+        <div class="text-box">
+          <div style="max-width: 371px; opacity: 0.25; color: #1C1C1C; font-size: 26px; font-family: Poppins; font-weight: 600; line-height: 36px; word-wrap: break-word">2</div>
+          <div style="flex-direction: column; justify-content: flex-start; align-items: flex-start; gap: 24px; display: flex">
+            <div style="max-width: 371px; color: #1C1C1C; font-size: 26px; font-family: Poppins; font-weight: 600; line-height: 36px; word-wrap: break-word">Remote Starters</div>
+            <div style="max-width: 540px; color: #6C6C6C; font-size: 16px; font-family: Poppins; font-weight: 400; line-height: 24px; word-wrap: break-word">Experience the pinnacle of convenience and comfort with our best-in-class remote starters, expertly installed and supported by a Lifetime Warranty* on both parts and labor. Give yourself the comfort of a warm car and elevate your daily drive with worry-free performance and lasting peace of mind.</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="gallery__item gallery__item--5">
+        <div class="text-box">
+          <div style="max-width: 371px; opacity: 0.25; color: #1C1C1C; font-size: 26px; font-family: Poppins; font-weight: 600; line-height: 36px; word-wrap: break-word">3</div>
+          <div style="flex-direction: column; justify-content: flex-start; align-items: flex-start; gap: 24px; display: flex">
+            <div style="max-width: 371px; color: #1C1C1C; font-size: 26px; font-family: Poppins; font-weight: 600; line-height: 36px; word-wrap: break-word">Radios, Cameras & More</div>
+            <div style="max-width: 540px; color: #6C6C6C; font-size: 16px; font-family: Poppins; font-weight: 400; line-height: 24px; word-wrap: break-word">Transform your driving experience with expert installation of cutting-edge electronics accessories. From advanced radios and dash cameras to parking sensors and more, our skilled technicians ensure seamless integration with the hottest new tech accessories for your ride. Elevate your vehicle's tech game with our precision installation services today.</div>
+          </div>
+        </div>
+      </div>
+      <div class="gallery__item gallery__item--6">
+          <img src="assets/images/stereo.png" alt="Gallery image 6" class="gallery__img">
+      </div>
+      <div class="gallery__item gallery__item--7">
+          <img src="assets/images/car-finish.png" alt="Gallery image 7" class="gallery__img">
+      </div>
+      <div class="gallery__item gallery__item--8">
+        <div class="text-box">
+          <div style="max-width: 371px; opacity: 0.25; color: #1C1C1C; font-size: 26px; font-family: Poppins; font-weight: 600; line-height: 36px; word-wrap: break-word">4</div>
+          <div style="flex-direction: column; justify-content: flex-start; align-items: flex-start; gap: 24px; display: flex">
+            <div style="color: #1C1C1C; font-size: 26px; font-family: Poppins; font-weight: 600; line-height: 36px; word-wrap: break-word">Paint Correction & Ceramic Coating</div>
+            <div style="max-width: 540px; color: #6C6C6C; font-size: 16px; font-family: Poppins; font-weight: 400; line-height: 24px; word-wrap: break-word">Experience the ultimate shine and protection for your vehicle with our ceramic coatings and paint correction services. Our expert technicians employ the latest techniques in buffing and polishing, ensuring your car not only looks its best but stays protected for the long haul. Elevate your vehicle's appearance and durability with our top-tier treatments today.</div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div *ngIf="isMobileLayout" style="display: flex; gap: 2vw; flex-direction: column;">
+
+      <div>
+        <img src="assets/images/tire-rolling.png" class="gallery__img col-img">
+      </div>
+
+      <div class="text-box">
+        <div style="max-width: 371px; opacity: 0.25; color: #1C1C1C; font-size: 26px; font-family: Poppins; font-weight: 600; line-height: 36px; word-wrap: break-word">1</div>
+        <div style="flex-direction: column; justify-content: flex-start; align-items: flex-start; gap: 24px; display: flex">
+          <div style="max-width: 371px; color: #1C1C1C; font-size: 26px; font-family: Poppins; font-weight: 600; line-height: 36px; word-wrap: break-word">Tires & Wheels</div>
+          <div style="max-width: 540px; color: #6C6C6C; font-size: 16px; font-family: Poppins; font-weight: 400; line-height: 24px; word-wrap: break-word">Elevate your ride to the next level with our premium selection of tires and wheels at competitive prices. Our cutting-edge tire machines guarantee precision installation, enhancing safety and style in every mile you drive. Elevate your driving experience with the perfect blend of performance and aesthetics.</div>
+        </div>
+      </div>
+
+      <div>
+        <img src="assets/images/remote-start.png" class="gallery__img col-img">
+      </div>
+
+      <div class="text-box">
+        <div style="max-width: 371px; opacity: 0.25; color: #1C1C1C; font-size: 26px; font-family: Poppins; font-weight: 600; line-height: 36px; word-wrap: break-word">2</div>
+        <div style="flex-direction: column; justify-content: flex-start; align-items: flex-start; gap: 24px; display: flex">
+          <div style="max-width: 371px; color: #1C1C1C; font-size: 26px; font-family: Poppins; font-weight: 600; line-height: 36px; word-wrap: break-word">Remote Starters</div>
+          <div style="max-width: 540px; color: #6C6C6C; font-size: 16px; font-family: Poppins; font-weight: 400; line-height: 24px; word-wrap: break-word">Experience the pinnacle of convenience and comfort with our best-in-class remote starters, expertly installed and supported by a Lifetime Warranty* on both parts and labor. Give yourself the comfort of a warm car and elevate your daily drive with worry-free performance and lasting peace of mind.</div>
+        </div>
+      </div>
+
+      <div>
+        <img src="assets/images/stereo.png" class="gallery__img col-img">
+      </div>
+      
+      <div class="text-box">
+        <div style="max-width: 371px; opacity: 0.25; color: #1C1C1C; font-size: 26px; font-family: Poppins; font-weight: 600; line-height: 36px; word-wrap: break-word">3</div>
+        <div style="flex-direction: column; justify-content: flex-start; align-items: flex-start; gap: 24px; display: flex">
+          <div style="max-width: 371px; color: #1C1C1C; font-size: 26px; font-family: Poppins; font-weight: 600; line-height: 36px; word-wrap: break-word">Radios, Cameras & More</div>
+          <div style="max-width: 540px; color: #6C6C6C; font-size: 16px; font-family: Poppins; font-weight: 400; line-height: 24px; word-wrap: break-word">Transform your driving experience with expert installation of cutting-edge electronics accessories. From advanced radios and dash cameras to parking sensors and more, our skilled technicians ensure seamless integration with the hottest new tech accessories for your ride. Elevate your vehicle's tech game with our precision installation services today.</div>
+        </div>
+      </div>
+
+      <div>
+        <img src="assets/images/car-finish.png" class="gallery__img col-img">
+      </div>
+
+      <div class="text-box">
+        <div style="max-width: 371px; opacity: 0.25; color: #1C1C1C; font-size: 26px; font-family: Poppins; font-weight: 600; line-height: 36px; word-wrap: break-word">4</div>
+        <div style="flex-direction: column; justify-content: flex-start; align-items: flex-start; gap: 24px; display: flex">
+          <div style="color: #1C1C1C; font-size: 26px; font-family: Poppins; font-weight: 600; line-height: 36px; word-wrap: break-word">Paint Correction & Ceramic Coating</div>
+          <div style="max-width: 540px; color: #6C6C6C; font-size: 16px; font-family: Poppins; font-weight: 400; line-height: 24px; word-wrap: break-word">Experience the ultimate shine and protection for your vehicle with our ceramic coatings and paint correction services. Our expert technicians employ the latest techniques in buffing and polishing, ensuring your car not only looks its best but stays protected for the long haul. Elevate your vehicle's appearance and durability with our top-tier treatments today.</div>
+        </div>
+      </div>
+    </div>
+</div>

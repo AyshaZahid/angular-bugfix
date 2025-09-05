@@ -1,0 +1,13 @@
+@use '../../common/variables.scss' as *;
+
+.container {
+    margin: auto;
+    max-width: $web-width;
+    padding: $side-padding;
+    box-sizing: border-box;
+}
+
+.background {
+    width: 100%; 
+    background: #f3f3f3;
+}

@@ -1,0 +1,65 @@
+button {
+    width: 100%;
+    padding-left: 48px; 
+    padding-right: 48px; 
+    padding-top: 12px; 
+    padding-bottom: 12px; 
+    border-radius: 4px; 
+    overflow: hidden; 
+    justify-content: center; 
+    align-items: center; 
+    gap: 8px; 
+    display: inline-flex;
+    text-align: center; 
+    font-size: 16px; 
+    font-family: Poppins; 
+    font-weight: 600; 
+    line-height: 24px; 
+    white-space: nowrap;
+    border: none;
+    transition-duration: 0.2s;
+    cursor: pointer;
+}
+
+button:disabled {
+    background: #999999; 
+    color: white; 
+    border: 1px solid #999999;
+    cursor: default;
+}
+
+.orange {
+    background: #FF3600; 
+    color: white; 
+    border: 1px solid #FF3600;
+}
+
+.orange:hover {
+    background: #ff5d30; 
+    color: white; 
+}
+
+.orange:active {
+    background: #FF3600; 
+    color: white; 
+}
+
+.white {
+    background: #FFFFFF; 
+    color: #6C6C6C; 
+    border: 1px solid #FFFFFF;
+}
+
+.white:hover {
+    background: #ff5d30; 
+    color: white; 
+}
+
+.white:active {
+    background: #FF3600; 
+    color: white; 
+}
+
+mat-form-field {
+    width: 100%;
+}

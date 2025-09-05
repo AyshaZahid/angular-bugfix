@@ -1,0 +1,71 @@
+.buttons-and-info {
+    flex-direction: column; 
+    justify-content: flex-start; 
+    align-items: flex-start;
+    gap: 48px; 
+    display: inline-flex
+}
+
+.tire-and-info {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.orange {
+    background: #FF3600; 
+    color: white; 
+    border: 1px solid #FF3600;
+}
+
+.orange:hover {
+    background: #ff5d30; 
+    color: white; 
+}
+
+.orange:active {
+    background: #FF3600; 
+    color: white; 
+}
+
+.outline {
+    background: transparent;
+    color: #FF3600;
+    border: 1px solid #FF3600;
+}
+
+.outline:hover {
+    background: #ff5d30; 
+    color: white;
+    border: 1px solid #ff5d30;
+}
+
+.outline:active {
+    background: #d92f00; 
+    color: white;
+    border: 1px solid #d92f00;
+}
+
+button {
+    height: 100%; 
+    width: 100%;
+    padding-left: 48px; 
+    padding-right: 48px; 
+    padding-top: 12px; 
+    padding-bottom: 12px; 
+    border-radius: 4px; 
+    overflow: hidden; 
+    justify-content: center; 
+    align-items: center; 
+    gap: 8px; 
+    display: inline-flex;
+    text-align: center; 
+    font-size: 16px; 
+    font-family: Poppins; 
+    font-weight: 600; 
+    line-height: 24px; 
+    white-space: nowrap;
+    border: none;
+    transition-duration: 0.2s;
+    cursor: pointer;
+}

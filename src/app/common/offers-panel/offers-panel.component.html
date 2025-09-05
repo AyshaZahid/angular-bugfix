@@ -1,0 +1,15 @@
+<div [ngStyle]="{'grid-template-columns': isDefaultLayout ? 'auto auto auto' : (isMobileLayout ? 'auto' : 'auto auto')}" style="display: grid; gap: 20px 40px; grid-template-columns: auto auto auto;" *ngIf="shownOffers.length > 0">
+    <div *ngFor="let offer of this.shownOffers">
+        <app-offers-card [cardInfo]="offer"></app-offers-card>
+    </div>
+</div>
+
+<app-orange-button *ngIf="shownOffers.length < offers.length" (clickedEvent)="showAllOffers()"  [buttonText]="'See All ' + offers.length + ' Offers'" style="margin-top: 72px;"></app-orange-button>
+
+<app-orange-button *ngIf="(shownOffers.length == offers.length) && offers.length > 0" (clickedEvent)="hideOffers()"  [buttonText]="'Hide Offers'" style="margin-top: 72px;"></app-orange-button>
+
+<div *ngIf="offers.length == 0 && this.loading == false">
+    <div style="width: 100%; color: white; font-size: 40px; font-family: Poppins; font-weight: 600; line-height: 56px; word-wrap: break-word">There are no offers at this time.</div>
+</div>
+
+<mat-spinner *ngIf="loading"></mat-spinner>

@@ -1,0 +1,12 @@
+<div *ngFor="let accordion of accordionInfo">
+    <div class="accordion">
+        <div class="header">
+            <div class="header-text">{{ accordion.title }}</div>
+            <!-- <img style="width: 24px; height: 24px;" src="assets/images/arrow-down.svg"> -->
+        </div>
+        <div class="body">
+            <div class="body-text">{{ accordion.body }}</div>
+            <div style="height: 1px; background: #b9b9b9; margin-top: 24px; margin-bottom: 24px;"></div>
+        </div>
+    </div>
+</div>

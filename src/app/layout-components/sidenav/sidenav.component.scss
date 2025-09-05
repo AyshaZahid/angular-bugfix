@@ -1,0 +1,38 @@
+a:hover {
+    background-color: #1c1c1c11;
+    border-radius: 4px; 
+    transition-duration: 0.2s;
+}
+
+.black-text {
+    color: #1C1C1C;
+    text-decoration: none;
+    font-feature-settings: 'clig' off, 'liga' off;
+    font-family: Poppins;
+    font-size: 32px;
+    font-style: normal;
+    font-weight: 600;
+    line-height: 48px; /* 150% */
+}
+
+.orange-text {
+    color: #FF3600;
+    text-decoration: none;
+    font-feature-settings: 'clig' off, 'liga' off;
+    font-family: Poppins;
+    font-size: 32px;
+    font-style: normal;
+    font-weight: 600;
+    line-height: 48px; /* 150% */
+}
+
+.icon-button {
+    width: 24px;
+    height: 24px; 
+    position: relative;
+    border: none;
+    justify-content: center;
+    align-items: center;
+    filter: invert(43%) sepia(7%) saturate(10%) hue-rotate(360deg) brightness(96%) contrast(90%);
+    cursor: pointer;
+}

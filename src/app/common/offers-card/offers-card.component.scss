@@ -1,0 +1,99 @@
+.long-orange {
+    margin-bottom: 24px;
+    margin-left: auto;
+    margin-right: auto;
+    width: 100%;
+    background: #FF3600;
+    color: white;
+    border: 1px solid #FF3600;
+}
+
+.long-orange:hover {
+    background: #ff5d30;
+    color: white;
+}
+
+.long-orange:active {
+    background: #FF3600;
+    color: white;
+}
+
+button {
+    padding-left: 48px;
+    padding-right: 48px;
+    padding-top: 12px;
+    padding-bottom: 12px;
+    border-radius: 4px;
+    overflow: hidden;
+    justify-content: center;
+    align-items: center;
+    gap: 8px;
+    display: inline-flex;
+    text-align: center;
+    font-size: 16px;
+    font-family: Poppins;
+    font-weight: 600;
+    line-height: 24px;
+    white-space: nowrap;
+    border: none;
+    transition-duration: 0.2s;
+    cursor: pointer;
+}
+
+.container {
+    max-width: 400px;
+    box-sizing: border-box;
+    padding: 40px;
+    background: #1C1C1C;
+    border-radius: 4px;
+    overflow: hidden;
+    border: 1px #F0F0F0 solid;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: flex-start;
+    display: flex;
+}
+
+.title {
+    height: 76px;
+    color: white;
+    font-family: Poppins;
+    font-weight: 600;
+    word-wrap: break-word;
+}
+
+.description {
+    height: 150px;
+    overflow: auto;
+    margin-bottom: 25px;
+    margin-top: 25px;
+    max-width: 320px;
+    color: #F0F0F0;
+    font-family: Poppins;
+    font-weight: 400;
+    line-height: 24px;
+    word-wrap: break-word;
+    display: flex;
+    align-items: center;
+}
+
+.fine-print {
+    max-width: 320px;
+    color: #878787;
+    font-size: 14px;
+    font-family: Poppins;
+    font-weight: 400;
+    line-height: 24px;
+    word-wrap: break-word;
+}
+
+.link {
+    max-width: 320px;
+    color: #878787;
+    font-size: 14px;
+    font-family: Poppins;
+    font-weight: 400;
+    text-decoration: underline;
+    line-height: 24px;
+    word-wrap: break-word;
+}
